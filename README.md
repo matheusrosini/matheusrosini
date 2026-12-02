@@ -1,123 +1,84 @@
-
-<h1 align="center">Matheus Rosini</h1>
-
 <p align="center">
-  <strong>Software Engineering Student | Full-Stack Development</strong>
+  <img src="./assets/header.svg" width="100%" alt="Matheus Rosini — Software Engineering" />
 </p>
 
 <p align="center">
-  PUC-Campinas · São Paulo, Brazil
+  <a href="https://github.com/matheusrosini?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Repositories" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Amatheusrosini"><img src="https://img.shields.io/badge/Contributions-161B22?style=for-the-badge&logo=git&logoColor=A78BFA" alt="Contributions" /></a>
 </p>
 
----
+## 01 / About me
 
-## About Me
+Estudante de Engenharia de Software na PUC-Campinas. Desenvolvo aplicações web e mobile, com interesse em backend, integração de sistemas e qualidade de software.
 
-Estudante de Engenharia de Software na PUC-Campinas, com interesse em desenvolvimento full-stack, arquitetura de software, APIs REST e bancos de dados.
+Meu foco é transformar problemas reais em soluções funcionais, do banco de dados à interface do usuário.
 
-Busco desenvolver soluções que resolvam problemas reais, aplicando boas práticas de programação, organização de código, segurança e qualidade de software.
+| Formação | Áreas de interesse | Atualmente |
+| :--- | :--- | :--- |
+| Engenharia de Software · PUC-Campinas | APIs REST, arquitetura, testes e segurança | Desenvolvimento de um catálogo digital de encomendas |
 
----
+## 02 / Selected projects
 
-## Tech Stack
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🌱 Prontuário Digital do Talhão</h3>
+<p><sub>PI IV · 2026 · Projeto em equipe</sub></p>
+<p>Gestão agrícola, análises de solo e rotação de culturas.</p>
+<p><b>Contribuições:</b> servidor Java via sockets, integração REST, autenticação JWT, otimização e testes.</p>
+<p><code>Java</code> <code>Spring Boot</code> <code>Flutter</code> <code>MongoDB</code></p>
+<a href="https://github.com/leodionel/ES-PI4-2026-T2-G14">Repositório</a> · <a href="https://github.com/leodionel/ES-PI4-2026-T2-G14/pulls?q=is%3Apr+author%3Amatheusrosini">Minhas PRs</a>
+</td>
+<td width="50%" valign="top">
+<h3>📈 MesclaInvest</h3>
+<p><sub>PI III · 2026 · Projeto em equipe</sub></p>
+<p>Aplicativo mobile de investimentos simulados em startups universitárias.</p>
+<p><b>Contribuições:</b> carteira digital simulada e atualização do Firebase App Check.</p>
+<p><code>Flutter</code> <code>Dart</code> <code>Firebase</code> <code>Node.js</code></p>
+<a href="https://github.com/giovanauchelli/ES-PI3-2026-T2-G02">Repositório</a> · <a href="https://github.com/giovanauchelli/ES-PI3-2026-T2-G02/pull/70">Minha contribuição</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🎓 NotaDez</h3>
+<p><sub>PI II · 2025 · Projeto em equipe</sub></p>
+<p>Plataforma web de gerenciamento acadêmico: turmas, alunos, disciplinas e notas.</p>
+<p><code>JavaScript</code> <code>Express</code> <code>OracleDB</code></p>
+<a href="https://github.com/matheusrosini/ES-PI2-2025-T2-G22">Repositório</a>
+</td>
+<td width="50%" valign="top">
+<h3>🍫 Brigadelícias da Gabi</h3>
+<p><sub>Projeto em desenvolvimento · Código privado</sub></p>
+<p>Catálogo digital de confeitaria com carrinho, preços e integração com WhatsApp Business.</p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+</td>
+</tr>
+</table>
 
-### Languages
+## 03 / Tech stack
 
-![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Dart](https://img.shields.io/badge/Dart-161B22?style=for-the-badge&logo=dart&logoColor=0175C2)
-![SQL](https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=postgresql&logoColor=white)
+| Área | Tecnologias |
+| :--- | :--- |
+| Linguagens | ![Java](https://img.shields.io/badge/Java-161B22?logo=openjdk&logoColor=ED8B00) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?logo=typescript&logoColor=3178C6) ![Dart](https://img.shields.io/badge/Dart-161B22?logo=dart&logoColor=54C5F8) ![SQL](https://img.shields.io/badge/SQL-161B22) |
+| Backend | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-161B22?logo=springboot&logoColor=6DB33F) ![Node.js](https://img.shields.io/badge/Node.js-161B22?logo=nodedotjs&logoColor=5FA04E) ![Express](https://img.shields.io/badge/Express-161B22?logo=express&logoColor=white) |
+| Frontend & Mobile | ![Flutter](https://img.shields.io/badge/Flutter-161B22?logo=flutter&logoColor=54C5F8) ![HTML5](https://img.shields.io/badge/HTML5-161B22?logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?logo=css3&logoColor=58A6FF) |
+| Dados | ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?logo=mongodb&logoColor=47A248) ![Oracle](https://img.shields.io/badge/Oracle-161B22?logo=oracle&logoColor=F80000) ![Firebase](https://img.shields.io/badge/Firebase-161B22?logo=firebase&logoColor=FFCA28) ![Redis](https://img.shields.io/badge/Redis-161B22?logo=redis&logoColor=DC382D) |
+| Ferramentas | ![Git](https://img.shields.io/badge/Git-161B22?logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-161B22?logo=github&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-161B22?logo=apachemaven&logoColor=C71A36) ![Android Studio](https://img.shields.io/badge/Android_Studio-161B22?logo=androidstudio&logoColor=3DDC84) |
 
-### Frontend
+## 04 / Engineering in practice
 
-![Flutter](https://img.shields.io/badge/Flutter-161B22?style=for-the-badge&logo=flutter&logoColor=54C5F8)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6)
+| Área | Exemplo de contribuição |
+| :--- | :--- |
+| Integração de sistemas | [Servidor Java e Spring Boot via sockets](https://github.com/leodionel/ES-PI4-2026-T2-G14/pull/39) |
+| Autenticação | [Login JWT e gerenciamento de talhões](https://github.com/leodionel/ES-PI4-2026-T2-G14/pull/56) |
+| Performance e testes | [Otimização da listagem de talhões](https://github.com/leodionel/ES-PI4-2026-T2-G14/pull/84) |
+| Mobile | [Configuração de compilação Android](https://github.com/leodionel/ES-PI4-2026-T2-G14/pull/85) |
 
-### Backend
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-161B22?style=for-the-badge&logo=springboot&logoColor=6DB33F)
-![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-![Express](https://img.shields.io/badge/Express-161B22?style=for-the-badge&logo=express&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-161B22?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-
-### Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Oracle](https://img.shields.io/badge/Oracle-161B22?style=for-the-badge&logo=oracle&logoColor=F80000)
-![Firebase](https://img.shields.io/badge/Firebase-161B22?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-![Redis](https://img.shields.io/badge/Redis-161B22?style=for-the-badge&logo=redis&logoColor=DC382D)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![Android Studio](https://img.shields.io/badge/Android_Studio-161B22?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
-![Maven](https://img.shields.io/badge/Maven-161B22?style=for-the-badge&logo=apachemaven&logoColor=C71A36)
-
----
-
-## Featured Projects
-
-### [Prontuário Digital do Talhão](https://github.com/leodionel/ES-PI4-2026-T2-G14)
-
-Sistema de gerenciamento agrícola desenvolvido para auxiliar no acompanhamento de talhões, análises de solo e rotação de culturas.
-
-**Minhas contribuições:**
-- Desenvolvimento do servidor Java com comunicação via sockets.
-- Integração entre Flutter e API REST.
-- Autenticação com JWT.
-- Otimização da listagem de talhões.
-- Implementação de testes e correções de integração.
-- Configuração da aplicação para Android.
-
-**Stack:** Java · Spring Boot · Flutter · MongoDB · Maven
-
-### [MesclaInvest](https://github.com/giovanauchelli/ES-PI3-2026-T2-G02)
-
-Aplicativo mobile que simula investimentos em startups vinculadas ao ecossistema de inovação da PUC-Campinas.
-
-**Minhas contribuições:** implementação da carteira digital e atualização do Firebase App Check.
-
-**Stack:** Flutter · Dart · Firebase · Node.js
-
-### [NotaDez](https://github.com/matheusrosini/ES-PI2-2025-T2-G22)
-
-Plataforma web de gerenciamento acadêmico, permitindo o controle de turmas, alunos, disciplinas e notas.
-
-**Stack:** JavaScript · Node.js · Express · OracleDB
-
-### Brigadelícias da Gabi
-
-Catálogo digital e sistema de encomendas para uma confeitaria, com carrinho de compras, gerenciamento de preços e integração com WhatsApp Business.
-
-**Stack:** HTML · CSS · JavaScript
-
-**Status:** Em desenvolvimento | Repositório privado
-
----
-
-## Currently Learning
-
-- Arquitetura e padrões de projeto.
-- Desenvolvimento backend com Java e Spring Boot.
-- Desenvolvimento de aplicações mobile.
-- Testes automatizados e qualidade de software.
-- Integração de inteligência artificial em aplicações.
-
----
-
-## GitHub Stats
+## 05 / GitHub activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=matheusrosini&show_icons=true&theme=github_dark&hide_border=true" />
-  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheusrosini&layout=compact&theme=github_dark&hide_border=true" />
+  <a href="https://github.com/matheusrosini?tab=overview">Acompanhe minhas contribuições no GitHub ↗</a>
 </p>
 
 ---
-
-<p align="center">
-  <i>Always learning, always building.</i>
-</p>
+<p align="center"><sub>Learning by building. Improving with every project.</sub></p>
