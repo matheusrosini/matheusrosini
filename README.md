@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="./assets/header.svg" width="100%" alt="Matheus Rosini — Software Engineering" />
 </p>
@@ -77,8 +78,19 @@ Meu foco é transformar problemas reais em soluções funcionais, do banco de da
 ## 05 / GitHub activity
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matheusrosini/matheusrosini/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/matheusrosini/matheusrosini/output/snake.svg">
+    <img width="100%" alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/matheusrosini/matheusrosini/output/snake.svg">
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://github.com/matheusrosini?tab=overview">Acompanhe minhas contribuições no GitHub ↗</a>
 </p>
 
 ---
-<p align="center"><sub>Learning by building. Improving with every project.</sub></p>
+
+<p align="center">
+  <sub>Learning by building. Improving with every project.</sub>
+</p>
