@@ -4,8 +4,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/matheusrosini?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Repositories" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Amatheusrosini"><img src="https://img.shields.io/badge/Contributions-161B22?style=for-the-badge&logo=git&logoColor=A78BFA" alt="Contributions" /></a>
+  <a href="https://www.linkedin.com/in/matheus-rosini-662a0b3b6/">
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+  <a href="mailto:matheusrosiniofc@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+  <a href="https://github.com/matheusrosini?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Repositories" />
+  </a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Amatheusrosini">
+    <img src="https://img.shields.io/badge/Contributions-161B22?style=for-the-badge&logo=git&logoColor=A78BFA" alt="Contributions" />
+  </a>
 </p>
 
 ## 01 / About me
@@ -83,7 +93,7 @@ Meu foco é transformar problemas reais em soluções funcionais, do banco de da
 </p>
 
 <p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com/?user=matheusrosini&theme=github-dark-blue&hide_border=true&background=161B22&ring=A78BFA&fire=A78BFA&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub Streak" />
+  <img width="75%" src="https://streak-stats.demolab.com/?user=matheusrosini&theme=github-dark-blue&hide_border=true&background=161B22&ring=A78BFA&fire=A78BFA&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub Streak" />
 </p>
 
 ## 06 / Contribution snake
