@@ -96,16 +96,6 @@ Meu foco é transformar problemas reais em soluções funcionais, do banco de da
   <img width="75%" src="https://streak-stats.demolab.com/?user=matheusrosini&theme=github-dark-blue&hide_border=true&background=161B22&ring=A78BFA&fire=A78BFA&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub Streak" />
 </p>
 
-## 06 / Contribution snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matheusrosini/matheusrosini/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/matheusrosini/matheusrosini/output/snake.svg">
-    <img width="100%" alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/matheusrosini/matheusrosini/output/snake.svg">
-  </picture>
-</p>
-
 <p align="center">
   <a href="https://github.com/matheusrosini?tab=overview">Acompanhe minhas contribuições no GitHub ↗</a>
 </p>
