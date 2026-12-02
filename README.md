@@ -75,7 +75,22 @@ Meu foco é transformar problemas reais em soluções funcionais, do banco de da
 | Performance e testes | [Otimização da listagem de talhões](https://github.com/leodionel/ES-PI4-2026-T2-G14/pull/84) |
 | Mobile | [Configuração de compilação Android](https://github.com/leodionel/ES-PI4-2026-T2-G14/pull/85) |
 
-## 05 / GitHub activity
+## 05 / GitHub analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=matheusrosini&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=161B22&title_color=58A6FF&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheusrosini&layout=compact&langs_count=8&hide_border=true&bg_color=161B22&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com/?user=matheusrosini&theme=github-dark-blue&hide_border=true&background=161B22&ring=A78BFA&fire=A78BFA&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=matheusrosini&bg_color=161B22&color=C9D1D9&title_color=58A6FF&line=58A6FF&point=A78BFA&area=true&area_color=58A6FF&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Activity Graph" />
+</p>
+
+## 06 / Contribution snake
 
 <p align="center">
   <picture>
